@@ -1,0 +1,65 @@
+.circle{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    border-radius: 50%;
+    animation: move 6s infinite;
+    transition: transform 1s, background-color 1s;
+}
+@keyframes move{
+    0%{
+        transform: translate(0,0) scale(1) ;
+        background-color: blue;
+    }
+    25%{
+        transform: translate(1400px,0) scale(1.5) ;
+        background-color: brown;
+    }
+    50%{
+        transform: translate(1400px,500px) scale(2.5) ;
+        background-color: blueviolet;
+    }
+    75%{
+        transform: translate(0,500px) scale(1.5) ;
+        background-color: aqua;
+    }
+    100%{
+        transform: translate(0,0) scale(1) ;
+        background-color: blue;
+    }
+}
+.button-color-change{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    height: 50px;
+    width: 150px;
+    background-color: brown;
+    border-radius: 5px;
+    text-align: center;
+    line-height: 50px;
+    transition: background-color 0.5s;
+    cursor: pointer;
+}
+@keyframes rotate{
+    0%{
+        transform: rotate(0) scale(1.0);
+        background-color: brown;
+    }
+    25%{
+        transform: rotate(60deg) scale(1.0);
+        background-color: rgb(144, 6, 66);
+    }
+    50%{
+        transform: rotate(120deg) scale(1.0);
+        background-color: rgb(205, 68, 9);
+    }
+    100%{
+        transform: rotate(180deg) scale(1.0);
+        background-color: brown;
+    }
+}
+.button-color-change:hover{
+    background-color: blueviolet;
+}

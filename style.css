@@ -1,0 +1,80 @@
+/* Ensures the body fills the entire viewport and provides a neutral background color */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background-color: #f0f0f0;
+}
+
+/* Centers the container using absolute positioning and negative margins */
+.container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 300px;
+    height: 300px;
+    margin-top: -150px; /* Centers vertically by offsetting half the height */
+    margin-left: -150px; /* Centers horizontally by offsetting half the width */
+    /* border: 2px solid #000; */
+}
+
+/* Styles the circle and enables smooth transitions for transformations and color changes */
+.circle {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background-color: red;
+    border-radius: 50%;
+    transition: transform 1s, background-color 1s;
+}
+
+/* Defines the animation for moving the circle along the square path */
+@keyframes move {
+    0% {
+        transform: translate(0, 0) scale(1);
+        background-color: red;
+    }
+    25% {
+        transform: translate(250px, 0) scale(1.2);
+        background-color: blue;
+    }
+    50% {
+        transform: translate(250px, 250px) scale(1);
+        background-color: green;
+    }
+    75% {
+        transform: translate(0, 250px) scale(0.8);
+        background-color: yellow;
+    }
+    100% {
+        transform: translate(0, 0) scale(1);
+        background-color: red;
+    }
+}
+
+/* Applies the animation to the circle and loops it infinitely */
+.circle {
+    animation: move 5s infinite;
+}
+
+/* Styles for the button box */
+.button-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100px;
+    height: 50px;
+    background-color: #007BFF;
+    color: white;
+    text-align: center;
+    line-height: 50px; /* Vertically centers text within the box */
+    cursor: pointer;
+    transition: background-color 0.3s;
+    border-radius: 5px;
+}
+
+/* Changes the button box color on hover */
+.button-box:hover {
+    background-color: #e9083c;
+}
